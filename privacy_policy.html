@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - QR Utility</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        h1 {
+            color: #1a73e8;
+            border-bottom: 2px solid #e8f0fe;
+            padding-bottom: 12px;
+            margin-top: 0;
+        }
+        h2 {
+            color: #202124;
+            margin-top: 30px;
+        }
+        p, li {
+            color: #5f6368;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 14px;
+            color: #9aa0a6;
+            border-top: 1px solid #f1f3f4;
+            padding-top: 20px;
+        }
+        .highlight {
+            background-color: #fcf8e3;
+            padding: 10px;
+            border-left: 4px solid #f0ad4e;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy - QR Utility</h1>
+        <p><strong>Last Updated: June 28, 2026</strong></p>
+
+        <p>Welcome to <strong>QR Utility</strong> (the "Application"). Your privacy is of the utmost importance to us. This Privacy Policy describes how QR Utility handles user information, data access, and third-party services.</p>
+
+        <div class="highlight">
+            <strong>Critical Privacy Principle:</strong> Unlike other services, QR Utility runs <strong>serverless</strong>. We do NOT maintain central servers, databases, or cloud dashboards that compile or track your redirects. All dynamic redirection files are generated on your device and hosted entirely on your personal cloud accounts (Google Drive or GitHub Gist).
+        </div>
+
+        <h2>1. Information Collection and Storage</h2>
+        <p>Because QR Utility operates on a client-only serverless model, your personal information is stored locally and securely:</p>
+        <ul>
+            <li><strong>OAuth Access Tokens:</strong> When you connect your Google Drive or GitHub account, secure access tokens are stored directly in your Android device's private, encrypted storage (SharedPreferences). These tokens never leave your device except to make direct API calls to Google or GitHub.</li>
+            <li><strong>Google Email Addresses:</strong> The Application may retrieve and display your Google account email locally to help you identify which profile is linked. We do not store or transmit this email to any third-party.</li>
+            <li><strong>Dynamic QR Metadata:</strong> Details about your QR codes (titles, redirect targets, file IDs) are stored in a local SQLite database (via Room) on your Android device.</li>
+        </ul>
+
+        <h2>2. Use of Cloud Accounts (Google Drive & GitHub Gist)</h2>
+        <p>The Application requests scopes to interact with Google Drive and GitHub solely to perform the services you request:</p>
+        <ul>
+            <li><strong>Google Drive API:</strong> The Application uses the <code>drive.file</code> scope. This is a secure, limited-access scope that permits the Application to only see and modify files that <em>it has created</em>. It cannot read your personal documents, photos, or other unrelated Google Drive files.</li>
+            <li><strong>GitHub Gist API:</strong> The Application requests access to your Gists to create, edit, or delete public/private redirection HTML files on your behalf.</li>
+        </ul>
+
+        <h2>3. Third-Party Advertising and Analytics</h2>
+        <p>The Application displays advertisement banners and interstitial ads using the Google AdMob service. AdMob may collect and process device identifiers and user data:</p>
+        <ul>
+            <li><strong>Device Identifiers:</strong> AdMob uses anonymous identifier tokens (Android Advertising ID) to deliver tailored, non-personalized, or personalized advertisements depending on user consent.</li>
+            <li>For more information on how Google manages advertising data, please review the <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Privacy Policy</a>.</li>
+        </ul>
+
+        <h2>4. Data Retention and Deletion</h2>
+        <ul>
+            <li><strong>Local Data:</strong> You can completely erase all local tokens, settings, and QR history simply by clearing the Application's cache/data or uninstalling it from your device.</li>
+            <li><strong>Cloud Data:</strong> If you delete a QR Code in the Application, the associated HTML redirect file is deleted from your connected Google Drive or GitHub Gist account automatically. You can also manually delete these files at any time by logging into your cloud accounts via a web browser.</li>
+        </ul>
+
+        <h2>5. Security</h2>
+        <p>We are committed to protecting your security. We employ industry-standard secure HTTPS network channels for all API communication with Google Drive, GitHub Gists, and AdMob. Because your credentials remain on your device, your accounts are secured by Google's and GitHub's own military-grade infrastructure.</p>
+
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy from time to time. You are advised to review this page periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.</p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions or suggestions about this Privacy Policy, do not hesitate to contact us at: <strong>your-support-email@domain.com</strong></p>
+
+        <div class="footer">
+            &copy; 2026 QR Utility. All Rights Reserved.
+        </div>
+    </div>
+</body>
+</html>
